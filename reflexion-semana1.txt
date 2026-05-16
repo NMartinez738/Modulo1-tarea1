@@ -1,0 +1,11 @@
+Yo creo que sí exixte una relación entre el uso responsable
+de la información en internet, la participación ciudadana
+y Git, porque en todos los casos se necesita organización,
+responsabilidad y trabajo en equipo. Por ejemplo, cuando
+una persona comparte información en redes sociales
+debe asegurarse de que lo que dice sea verdadero y 
+respetuoso, ya que eso influye en los demás y en la
+convivencia.
+Deuna manera parecida, Git ayuda a que varias personas 
+trabajen organizadamene en un mismo proyecto, evitando 
+desorden o peleas entre lo que hace cada uno.
